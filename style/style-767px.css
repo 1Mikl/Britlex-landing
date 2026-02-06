@@ -1,0 +1,244 @@
+@media (max-width: 767px) {
+    .conteiner {
+        max-width: 737px;
+    }
+
+    /*------------ nev-menu----------------- */
+    .btn-burger {
+        background-color: #fff;
+        border: none;
+        width: 50px;
+        height: 50px;
+        display: block;
+        cursor: pointer;
+        padding: 0;
+        padding: 0 10px;
+    }
+
+    .line-burger100 {
+        display: block;
+        width: 30px;
+        height: 3px;
+        background-color: rgba(57, 81, 94, 1);
+        margin-bottom: 4px;
+        border-radius: 2px;
+    }
+
+    .line-burger70 {
+        display: block;
+        width: 21px;
+        height: 3px;
+        background-color: rgba(57, 81, 94, 1);
+        border-radius: 2px;
+    }
+
+    .btn-burger {
+        display: block;
+    }
+
+    .britlex-nav {
+        display: none;
+
+    }
+
+
+    .drop:hover .britlex-nav {
+        display: block;
+        position: absolute;
+        background-color: #fff;
+        right: 1px;
+
+    }
+
+
+    /* ----------header------------ */
+
+
+    .left-header-info h1 {
+        width: 217px;
+        height: 135px;
+        font-size: 36px;
+        line-height: 45px;
+        padding-top: 36px;
+        margin-bottom: 48px;
+    }
+
+    .left-header-info p {
+        width: 360px;
+        font-size: 16px;
+        line-height: 24px;
+        margin-bottom: 3px;
+    }
+
+    .btn-black {
+        width: 236px;
+        height: 65px;
+        font-size: 18px;
+        line-height: 27px;
+    }
+
+    .info-h1 img {
+        max-width: 50px;
+        padding: 0;
+    }
+
+    .right-header-info {
+        padding-top: 20px;
+        max-width: 352px;
+    }
+
+    .right-header-info img {
+        width: 100%;
+    }
+
+    /* --------------skills-------------- */
+    .skills {
+        margin-bottom: 19px;
+    }
+
+    .conteiner h2 {
+        font-size: 30px;
+        margin-bottom: 37px;
+    }
+
+    .info-skills h3 {
+        color: rgba(38, 50, 56, 1);
+        font-size: 20px;
+    }
+
+    .info-skills p {
+        font-size: 13px;
+        font-weight: 400;
+        line-height: 20px;
+    }
+
+    .btn-skills {
+        width: 178px;
+        height: 50px;
+        font-size: 16px;
+        line-height: 24px;
+    }
+    /* --------------about us--------------- */
+    .about_us {
+        margin-bottom: 87px;
+    }
+
+    .about-left-info h2 {
+        font-size: 30px;
+        margin-bottom: 11px;
+    }
+
+    .about-left-info-items>p {
+        font-size: 14px;
+        line-height: 21px;
+        margin-top: 12px;
+    }
+
+    .about-bottom-info h3 {
+        font-size: 22px;
+    }
+
+    .about-bottom-info p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+    .about-right-info {
+        max-width: 295px;
+        padding-top: 33px;
+        width: 100%;
+    }
+
+    .about-right-info img {
+        width: 100%;
+        padding-top: 59px;
+        padding-right: 9px;
+    }
+
+     /* ---------------pricing------------------- */
+    .pricing {
+        margin-bottom: 60px;
+    }
+
+    .pricing .conteiner h2 {
+        font-size: 30px;
+    }
+
+    .self-study h3 {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .self-study p {
+        font-size: 14px;
+        line-height: 21px;
+        max-width: 200px;
+    }
+
+    .btn-pricing {
+        width: 205px;
+        font-size: 22px;
+        line-height: 33px;
+    }
+
+    .btn-pricing-month {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .pricing-webinar {
+        max-width: 210px;
+    }
+
+    .pricing-lesson {
+        max-width: 219px;
+    }
+
+    .pricing-online {
+        max-width: 197px;
+
+    }
+    /* ---------------contact------------- */
+    
+
+    .pages-contact {
+        max-width: 233px;
+        margin-top: 19px;
+    }
+
+    .contact-us h2 {
+        font-size: 30px;
+        margin-bottom: 0;
+    }
+
+    .contact-us p {
+        max-width: 300px;
+        font-size: 14px;
+        line-height: 21px;
+        margin-bottom: 36px;
+    }
+
+    .contact-email input {
+        width: 283px;
+        height: 50px;
+        padding: 23px 38px;
+        font-size: 12px;
+        line-height: 18px;
+
+    }
+
+    .btn-contact {
+        width: 145px;
+        height: 50px;
+    }
+    /* -------------footer----------- */
+
+    
+
+    .footer-nav-list a {
+        font-size: 13px;
+        line-height: 20px;
+    }
+
+
+}        
